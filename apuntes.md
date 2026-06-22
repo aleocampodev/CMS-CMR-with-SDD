@@ -34,10 +34,10 @@ Como hacer un fichero de agentes:
 # -> nivel de sistema (documento completo)
 ## -> feature, módulos / bloques grandes de funcionalidaes (Autenticacion, Blog, Pacientes, Reservas ,etc)
 ### -> tarea específica, funcionalidades dentro d eun modulo
-video 7 comenzando
+bullets -> especificar requisitos concretos
 
 La estructura de un fichero de agentes (AGENTS.md o CLAUDE.md)
-
+Estructura del fichero 
 
 
 Como funciona el flujo de trabajo con el SDD  y las fases de desarrollo:
@@ -54,10 +54,36 @@ Prompts para exprimir al agente de IA al maximo:
 
 SDD hibrido vs SDD estricto:
 
+SDD hibrido: Mismas reglas del SDD tradicional, combina ingenieria de prompts y vibe coding descriptivo, igualmente poniendo reglas y limites en los prompts e indicaciones en el fichero de agentes. El resultado es identico si explica todo bien. Mas facil y fluido de hacer
+
+SDD estricto: Es una lista de funcionalidades mas concisas o esquematica pero mas ordenadas, a veces quizas con menos contexto de como debe quedar la app, pero si con mas seguridad al nivel de que si y que no puede hacer el agente con el codigo que genere 
 
 
 La estructura de una SPEC
+estructura de specs estricto
+## Funcionalidad: Nombre e la feature
 
+### Objetivo: 
+Que problema resuelve la funcionalidad
+
+### Entradas
+- Campo 1
+- Campo 2
+- Campo 3 
+
+### Salidas
+Resultado esperado
+
+### Reglas
+- Restricciones
+- Validaciones
+
+### Comportamiento
+- Paso 1
+- Paso 2
+- Paso 3
+
+### Ejemplo de uso 
 
 
 Diferentes opciones para hacer SDD
