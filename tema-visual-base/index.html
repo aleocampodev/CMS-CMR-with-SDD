@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Valentina Ramos — Psicóloga Clínica</title>
+  <meta name="description" content="Acompañamiento psicológico profesional. Terapia individual, de pareja y manejo del estrés. Consulta en Medellín y online.">
+
+  <!-- Google Fonts (preconnect) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Font Awesome 6 — Local (carpeta fonts/fontawesome/) -->
+  <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css" />
+
+  <!-- CSS Modular -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+
+  <style>
+    /* Estilos mínimos in-page solo para SVGs decorativos del hero */
+    .hero__deco-circle {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .hero__deco-circle-1 { width: 600px; height: 600px; top: -200px; right: -200px; }
+    .hero__deco-circle-2 { width: 400px; height: 400px; top: -100px; right: -100px; }
+    .about__numbers {
+      display: flex; gap: 2rem; margin-top: 2.5rem; padding-top: 2.5rem;
+      border-top: 1px solid var(--color-warm-gray);
+    }
+    .about__num-value {
+      font-family: var(--font-display); font-size: 2.5rem;
+      color: var(--color-navy); font-weight: 600; line-height: 1;
+    }
+    .about__num-label {
+      font-size: var(--text-xs); color: var(--color-mid-gray);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.25rem;
+    }
+    .about__badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .mobile-menu {
+      display: none; position: fixed; inset: 0; top: var(--nav-height);
+      background: rgba(247,245,242,0.98); backdrop-filter: blur(16px);
+      padding: 2rem; z-index: 99; flex-direction: column; gap: 1.5rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: var(--font-display); font-size: 1.8rem;
+      color: var(--color-navy); font-weight: 500;
+      border-bottom: 1px solid var(--color-warm-gray); padding-bottom: 1rem;
+    }
+    .nav__menu-toggle {
+      display: none; font-size: 1.4rem; color: var(--color-navy); padding: 0.5rem;
+    }
+    @media (max-width: 768px) {
+      .nav__menu-toggle { display: block; }
+    }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    @media (max-width: 900px) { .services-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .services-grid { grid-template-columns: 1fr; } }
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    @media (max-width: 900px) { .blog-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .blog-grid { grid-template-columns: 1fr; } }
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    @media (max-width: 900px) { .testi-grid { grid-template-columns: 1fr; } }
+    .photo-placeholder {
+      width: 100%; height: 100%; object-fit: cover;
+      background: linear-gradient(160deg, #A8C9B5 0%, #7BAE8C 40%, #1B2A4A 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem; border-radius: inherit;
+    }
+    .photo-placeholder-sm {
+      background: linear-gradient(135deg, #A8C9B5, #7BAE8C);
+      border-radius: inherit; width: 100%; height: 100%;
+      display: flex; align-items: center; justify-content: center; font-size: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== NAVEGACIÓN ===================== -->
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#inicio" class="nav__logo">
+      <div class="nav__logo-mark">V</div>
+      <span class="nav__logo-text">Valentina Ramos</span>
+    </a>
+
+    <ul class="nav__links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#casos">Casos</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contacto" class="nav__cta">Agendar sesión</a></li>
+    </ul>
+
+    <button class="nav__menu-toggle" aria-label="Menú">☰</button>
+  </div>
+</nav>
+
+<!-- Menú mobile -->
+<div class="mobile-menu">
+  <a href="#sobre-mi">Sobre mí</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#casos">Casos</a>
+  <a href="#blog">Blog</a>
+  <a href="#contacto">Agendar sesión →</a>
+</div>
+
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="hero__bg">
+    <div class="hero__blob-1"></div>
+    <div class="hero__blob-2"></div>
+    <div class="hero__grid-lines"></div>
+    <div class="hero__deco-circle hero__deco-circle-1"></div>
+    <div class="hero__deco-circle hero__deco-circle-2"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero__inner">
+      <!-- Texto -->
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <span class="hero__eyebrow-dot"></span>
+          Sesiones disponibles · Online &amp; Presencial
+        </div>
+
+        <h1 class="hero__title">
+          <span class="hero-word">Tu</span>
+          <span class="hero-word"> mente</span>
+          <span class="hero-word"> merece</span>
+          <br>
+          <em class="hero-word">cuidado</em>
+          <span class="hero-word"> y</span>
+          <span class="accent-line hero-word">claridad.</span>
+        </h1>
+
+        <p class="hero__desc">
+          Acompañamiento psicológico personalizado para quienes buscan transformar su bienestar emocional en un proceso real, profundo y sostenible.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn-gold btn-lg">
+            Reservar primera sesión
+          </a>
+          <a href="#sobre-mi" class="hero__play">
+            <span class="hero__play-icon"><i class="fa-solid fa-play" style="font-size:0.7rem; margin-left:2px;"></i></span>
+            Conoce mi enfoque
+          </a>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="hero__visual deco-float-slow">
+        <div class="hero__photo-frame">
+          <div class="hero__photo-bg"></div>
+          <img
+            class="hero__photo-img"
+            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=750&fit=crop&crop=faces,top&q=85"
+            alt="Dra. Valentina Ramos — Psicóloga Clínica"
+            style="width:100%; height:100%; object-fit:cover; border-radius:24px; position:relative; z-index:1;"
+            loading="eager"
+          />
+
+          <!-- Tarjeta flotante 1 -->
+          <div class="hero__photo-card hero__photo-card--1" style="animation: float 6s ease-in-out infinite 0.5s;">
+            <span class="hero__card-emoji"><i class="fa-solid fa-leaf" style="color:var(--color-sage);font-size:1.8rem;"></i></span>
+            <div>
+              <div class="hero__card-label">Sesiones realizadas</div>
+              <div class="hero__card-value">+2,400</div>
+            </div>
+          </div>
+
+          <!-- Tarjeta flotante 2 -->
+          <div class="hero__photo-card hero__photo-card--2" style="animation: float 7s ease-in-out infinite 1s;">
+            <div class="hero__card-label">Satisfacción</div>
+            <div class="hero__card-value" style="color: var(--color-sage);">98%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero__scroll">
+    <span>Desplaza</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ===================== SOBRE MÍ ===================== -->
+<section class="about" id="sobre-mi">
+  <div class="container">
+    <div class="about__inner">
+
+      <!-- Foto -->
+      <div class="about__photo-wrap reveal-left">
+        <div class="about__photo-deco"></div>
+        <img
+          class="about__photo"
+          src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=600&h=800&fit=crop&crop=faces,top&q=85"
+          alt="Dra. Valentina Ramos en consulta"
+          style="width:100%; aspect-ratio:3/4; object-fit:cover; object-position: top center; border-radius:24px; display:block;"
+          loading="lazy"
+        />
+        <div class="about__creds">
+          <div class="about__creds-title">Certificaciones</div>
+          <div class="about__cred-item"><i class="fa-solid fa-graduation-cap"></i> Psicología Clínica — UdeA</div>
+          <div class="about__cred-item"><i class="fa-solid fa-certificate"></i> Máster en TCC — U. Nacional</div>
+          <div class="about__cred-item"><i class="fa-solid fa-spa"></i> Mindfulness MBSR</div>
+          <div class="about__cred-item"><i class="fa-solid fa-shield-halved"></i> Certificada COLPSIC</div>
+        </div>
+      </div>
+
+      <!-- Contenido -->
+      <div class="about__content reveal-right">
+        <div class="section-label">Sobre mí</div>
+        <h2 class="section-title" style="margin-bottom: 1.5rem;">
+          Transformar el dolor<br>
+          <em style="font-style:italic; color: var(--color-sage);">en comprensión</em>
+        </h2>
+
+        <div class="about__badges">
+          <span class="badge badge-sage">Terapia Cognitivo-Conductual</span>
+          <span class="badge badge-gold">Mindfulness</span>
+          <span class="badge badge-sage">Apego y relaciones</span>
+          <span class="badge badge-gold">Trauma</span>
+        </div>
+
+        <p class="about__text">
+          Soy psicóloga clínica con más de 10 años acompañando a personas en sus procesos de cambio. Mi enfoque integra la Terapia Cognitivo-Conductual con técnicas de Mindfulness y una mirada humanista que coloca tu historia, tus recursos y tu tiempo al centro del proceso.
+        </p>
+        <p class="about__text">
+          Creo que pedir ayuda es un acto de valentía. Cada persona llega con una historia única y merece un espacio seguro, sin juicios, donde pueda descubrirse con honestidad y avanzar con propósito.
+        </p>
+
+        <!-- Skill bars -->
+        <div style="margin-top: 1.5rem;">
+          <div class="skill-bar" data-skill="95">
+            <div class="skill-bar__header"><span>Terapia Cognitivo-Conductual</span><span>95%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-bar" data-skill="88">
+            <div class="skill-bar__header"><span>Mindfulness & Regulación Emocional</span><span>88%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-bar" data-skill="82">
+            <div class="skill-bar__header"><span>Terapia de Pareja y Familia</span><span>82%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill"></div></div>
+          </div>
+        </div>
+
+        <div class="about__numbers">
+          <div>
+            <div class="about__num-value"><span data-counter="10">0</span>+</div>
+            <div class="about__num-label">Años de experiencia</div>
+          </div>
+          <div>
+            <div class="about__num-value"><span data-counter="2400">0</span></div>
+            <div class="about__num-label">Sesiones realizadas</div>
+          </div>
+          <div>
+            <div class="about__num-value"><span data-counter="98">0</span>%</div>
+            <div class="about__num-label">Satisfacción</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== SERVICIOS ===================== -->
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="services__header reveal">
+      <div class="section-label">Servicios</div>
+      <h2 class="section-title">¿En qué puedo<br>acompañarte?</h2>
+    </div>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <div class="service-card reveal delay-1">
+        <div class="service-card__icon"><i class="fa-solid fa-brain"></i></div>
+        <h3 class="service-card__title">Terapia Individual</h3>
+        <p class="service-card__text">Proceso personalizado para abordar ansiedad, depresión, baja autoestima, duelos y otros desafíos emocionales.</p>
+        <a href="#contacto" class="btn-arrow" style="margin-top: 1.5rem;">Agendar →</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card reveal delay-2">
+        <div class="service-card__icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <h3 class="service-card__title">Terapia de Pareja</h3>
+        <p class="service-card__text">Mejora la comunicación, resuelve conflictos recurrentes y fortalece el vínculo afectivo en tu relación.</p>
+        <a href="#contacto" class="btn-arrow" style="margin-top: 1.5rem;">Agendar →</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card reveal delay-3">
+        <div class="service-card__icon"><i class="fa-solid fa-leaf"></i></div>
+        <h3 class="service-card__title">Mindfulness</h3>
+        <p class="service-card__text">Aprende a vivir el presente con plena consciencia. Técnicas basadas en MBSR para manejar el estrés diario.</p>
+        <a href="#contacto" class="btn-arrow" style="margin-top: 1.5rem;">Agendar →</a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="service-card reveal delay-1">
+        <div class="service-card__icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+        <h3 class="service-card__title">Manejo del Estrés</h3>
+        <p class="service-card__text">Herramientas concretas para identificar fuentes de estrés y desarrollar estrategias de regulación efectivas.</p>
+        <a href="#contacto" class="btn-arrow" style="margin-top: 1.5rem;">Agendar →</a>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="service-card reveal delay-2">
+        <div class="service-card__icon"><i class="fa-solid fa-head-side-brain"></i></div>
+        <h3 class="service-card__title">Trauma &amp; EMDR</h3>
+        <p class="service-card__text">Procesamiento de experiencias traumáticas a través de técnicas especializadas validadas científicamente.</p>
+        <a href="#contacto" class="btn-arrow" style="margin-top: 1.5rem;">Agendar →</a>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="service-card reveal delay-3">
+        <div class="service-card__icon"><i class="fa-solid fa-laptop-medical"></i></div>
+        <h3 class="service-card__title">Terapia Online</h3>
+        <p class="service-card__text">Sesiones virtuales con la misma calidad y calidez de la consulta presencial. Desde donde estés.</p>
+        <a href="#contacto" class="btn-arrow" style="margin-top: 1.5rem;">Agendar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== STATS BAND ===================== -->
+<section class="stats-band">
+  <div class="container">
+    <div class="stats-band__grid">
+      <div class="stat-card reveal delay-1">
+        <div class="stat-card__number"><span data-counter="10">0</span>+</div>
+        <div class="stat-card__label">Años de experiencia</div>
+      </div>
+      <div class="stat-card reveal delay-2">
+        <div class="stat-card__number"><span data-counter="2400">0</span></div>
+        <div class="stat-card__label">Sesiones realizadas</div>
+      </div>
+      <div class="stat-card reveal delay-3">
+        <div class="stat-card__number"><span data-counter="840">0</span></div>
+        <div class="stat-card__label">Pacientes acompañados</div>
+      </div>
+      <div class="stat-card reveal delay-4">
+        <div class="stat-card__number"><span data-counter="98">0</span>%</div>
+        <div class="stat-card__label">Satisfacción reportada</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CASOS ===================== -->
+<section class="about" id="casos" style="background: #fff; padding: 7rem 0;">
+  <div class="container">
+    <div style="text-align:center; margin-bottom: 4rem;" class="reveal">
+      <div class="section-label" style="justify-content:center;">Casos de éxito</div>
+      <h2 class="section-title">Historias de transformación</h2>
+      <p class="section-body" style="margin: 1rem auto 0; text-align: center;">
+        Cada historia es única. Estos son relatos (con consentimiento y anonimato) de procesos que cambiaron vidas.
+      </p>
+    </div>
+
+    <!-- Casos -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+
+      <!-- Caso 1 -->
+      <div style="background: var(--color-cream); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--color-warm-gray);" class="reveal delay-1">
+        <div style="height: 200px; background: linear-gradient(160deg, #A8C9B5, #1B2A4A); display:flex; align-items:center; justify-content:center; font-size:4rem;">
+          🌱
+        </div>
+        <div style="padding: 2rem;">
+          <div class="badge badge-sage" style="margin-bottom: 1rem;">Ansiedad · 8 meses</div>
+          <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--color-navy); margin-bottom: 1rem; font-weight:500;">
+            "Aprendí que la ansiedad no me define"
+          </h3>
+          <p style="font-size: 0.95rem; color: var(--color-mid-gray); line-height: 1.8;">
+            Sofía, 28 años, llegó con ataques de pánico frecuentes que le impedían trabajar. A través de TCC y técnicas de exposición gradual, logró retomar su vida profesional y desarrollar herramientas para gestionar los picos de ansiedad.
+          </p>
+          <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-warm-gray); font-size: 0.8rem; color: var(--color-mid-gray);">
+            <i class="fa-solid fa-circle-check" style="color:var(--color-sage);"></i> Reducción del 85% en episodios de pánico
+          </div>
+        </div>
+      </div>
+
+      <!-- Caso 2 -->
+      <div style="background: var(--color-cream); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--color-warm-gray);" class="reveal delay-2">
+        <div style="height: 200px; background: linear-gradient(160deg, #C9A96E, #1B2A4A); display:flex; align-items:center; justify-content:center; font-size:4rem;">
+          💞
+        </div>
+        <div style="padding: 2rem;">
+          <div class="badge badge-gold" style="margin-bottom: 1rem;">Pareja · 6 meses</div>
+          <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--color-navy); margin-bottom: 1rem; font-weight:500;">
+            "Volvimos a escucharnos de verdad"
+          </h3>
+          <p style="font-size: 0.95rem; color: var(--color-mid-gray); line-height: 1.8;">
+            Carlos y Manuela llevaban 3 años en conflicto constante. El proceso les permitió identificar patrones de comunicación tóxicos, sanar heridas del pasado y construir nuevas formas de relacionarse basadas en el respeto mutuo.
+          </p>
+          <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-warm-gray); font-size: 0.8rem; color: var(--color-mid-gray);">
+            <i class="fa-solid fa-circle-check" style="color:var(--color-gold);"></i> Comunicación restaurada · Proyecto familiar renovado
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== TESTIMONIOS ===================== -->
+<section class="testimonials">
+  <div class="container">
+    <div class="testimonials__header reveal">
+      <div class="section-label">Testimonios</div>
+      <h2 class="section-title">Lo que dicen<br>quienes ya dieron el paso</h2>
+    </div>
+
+    <div class="testi-grid">
+
+      <div class="testimonial-card reveal delay-1">
+        <div class="testimonial-card__quote">"</div>
+        <p class="testimonial-card__text">El proceso con Valentina fue un antes y un después en mi vida. Por primera vez sentí que alguien realmente me escuchaba sin juzgarme.</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">AM</div>
+          <div>
+            <div class="testimonial-card__name">Ana María R.</div>
+            <div class="testimonial-card__role">Ansiedad generalizada · Medellín</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-2">
+        <div class="testimonial-card__quote">"</div>
+        <p class="testimonial-card__text">Las sesiones online me permitieron continuar mi proceso desde España. La calidad y calidez no cambiaron nada respecto a la presencial.</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">JP</div>
+          <div>
+            <div class="testimonial-card__name">Juan Pablo M.</div>
+            <div class="testimonial-card__role">Duelo migratorio · Barcelona</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-3">
+        <div class="testimonial-card__quote">"</div>
+        <p class="testimonial-card__text">Fui escéptica al principio. Hoy, a 6 meses de proceso, no me reconozco en el buen sentido. Tengo herramientas reales para vivir mejor.</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">LC</div>
+          <div>
+            <div class="testimonial-card__name">Laura C.</div>
+            <div class="testimonial-card__role">Depresión · Bogotá</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== BLOG ===================== -->
+<section class="blog" id="blog">
+  <div class="container">
+    <div class="blog__header reveal">
+      <div>
+        <div class="section-label">Blog</div>
+        <h2 class="section-title">Reflexiones &amp; recursos</h2>
+      </div>
+      <a href="#blog" class="btn-arrow">Ver todos los artículos →</a>
+    </div>
+
+    <div class="blog-grid">
+
+      <!-- Artículo 1 -->
+      <article class="blog-card reveal delay-1">
+        <div class="blog-card__img-wrap">
+          <div class="blog-card__img" style="background: linear-gradient(135deg, #A8C9B5 0%, #1B2A4A 100%); display:flex; align-items:center; justify-content:center; font-size:3rem;">
+            🧘
+          </div>
+        </div>
+        <div class="blog-card__body">
+          <span class="blog-card__tag">Ansiedad</span>
+          <h3 class="blog-card__title">5 señales de que la ansiedad está controlando tu vida (y cómo retomar el mando)</h3>
+          <p class="blog-card__excerpt">La ansiedad adaptativa es necesaria. Pero cuando supera cierto umbral, empieza a limitar decisiones, relaciones y calidad de vida.</p>
+          <div class="blog-card__meta">
+            <span>14 mayo 2025</span>
+            <span class="blog-card__meta-dot"></span>
+            <span>7 min lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Artículo 2 -->
+      <article class="blog-card reveal delay-2">
+        <div class="blog-card__img-wrap">
+          <div class="blog-card__img" style="background: linear-gradient(135deg, #C9A96E 0%, #1B2A4A 100%); display:flex; align-items:center; justify-content:center; font-size:3rem;">
+            💬
+          </div>
+        </div>
+        <div class="blog-card__body">
+          <span class="blog-card__tag">Relaciones</span>
+          <h3 class="blog-card__title">¿Cómo comunicarse sin herir? El arte de la asertividad en pareja</h3>
+          <p class="blog-card__excerpt">La comunicación asertiva no es innata, se aprende. Te explico los 4 pilares que transforman conversaciones difíciles en oportunidades de conexión.</p>
+          <div class="blog-card__meta">
+            <span>2 abril 2025</span>
+            <span class="blog-card__meta-dot"></span>
+            <span>9 min lectura</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Artículo 3 -->
+      <article class="blog-card reveal delay-3">
+        <div class="blog-card__img-wrap">
+          <div class="blog-card__img" style="background: linear-gradient(135deg, #7BAE8C 0%, #2E3139 100%); display:flex; align-items:center; justify-content:center; font-size:3rem;">
+            🌙
+          </div>
+        </div>
+        <div class="blog-card__body">
+          <span class="blog-card__tag">Mindfulness</span>
+          <h3 class="blog-card__title">Ritual nocturno: 10 minutos de mindfulness para dormir mejor</h3>
+          <p class="blog-card__excerpt">El insomnio y la mente acelerada en las noches afectan a 1 de cada 3 adultos. Esta secuencia de mindfulness basada en MBSR puede cambiar tu descanso.</p>
+          <div class="blog-card__meta">
+            <span>18 marzo 2025</span>
+            <span class="blog-card__meta-dot"></span>
+            <span>5 min lectura</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CONTACTO ===================== -->
+<section class="contact" id="contacto">
+  <div class="container">
+    <div class="contact__inner">
+
+      <!-- Info -->
+      <div class="reveal-left">
+        <div class="section-label">Contacto</div>
+        <h2 class="contact__info-title">
+          El primer paso<br>es el más<br>
+          <em style="font-style:italic; color: var(--color-sage);">importante.</em>
+        </h2>
+        <p class="contact__info-text">
+          Agendemos una sesión de exploración gratuita de 20 minutos. Sin compromiso, para conocernos y ver si somos un buen match terapéutico.
+        </p>
+
+        <div class="contact-item">
+          <div class="contact-item__icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="contact-item__label">Consultorio</div>
+            <div class="contact-item__value">Cra. 43A #7-50, El Poblado, Medellín</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <div class="contact-item__label">Teléfono / WhatsApp</div>
+            <div class="contact-item__value">+57 315 890 0000</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="contact-item__label">Correo electrónico</div>
+            <div class="contact-item__value">hola@valentinaRamos.co</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <div class="contact-item__label">Horario de atención</div>
+            <div class="contact-item__value">Lunes a Viernes · 8am – 6pm</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulario -->
+      <div class="contact-form reveal-right">
+        <h3 style="font-family: var(--font-display); font-size: 1.6rem; color: var(--color-navy); margin-bottom: 2rem; font-weight:500;">
+          Cuéntame sobre ti
+        </h3>
+        <form novalidate>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label class="form-label">Nombre</label>
+              <input type="text" class="form-input" placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Apellido</label>
+              <input type="text" class="form-input" placeholder="Tu apellido" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Correo electrónico</label>
+            <input type="email" class="form-input" placeholder="tu@correo.com" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">¿Qué tipo de acompañamiento buscas?</label>
+            <select class="form-select">
+              <option value="">Selecciona una opción</option>
+              <option>Terapia individual</option>
+              <option>Terapia de pareja</option>
+              <option>Manejo del estrés / Mindfulness</option>
+              <option>Trauma</option>
+              <option>No estoy seguro/a todavía</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Cuéntame brevemente qué te trae aquí</label>
+            <textarea class="form-textarea" placeholder="Sin presión, comparte lo que quieras..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; justify-content: center;">
+            Enviar y agendar sesión exploratoria
+          </button>
+
+          <p style="font-size: var(--text-xs); color: var(--color-mid-gray); text-align: center; margin-top: 1rem;">
+            <i class="fa-solid fa-lock"></i> Información 100% confidencial. Respuesta en menos de 24h.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand-name">Valentina Ramos</div>
+        <p class="footer__tagline">
+          Psicóloga clínica comprometida con tu bienestar. Acompañamiento con evidencia, humanidad y propósito.
+        </p>
+      </div>
+      <div>
+        <div class="footer__col-title">Navegación</div>
+        <ul class="footer__links">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#casos">Casos</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Sígueme</div>
+        <ul class="footer__links">
+          <li><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+          <li><a href="#"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
+          <li><a href="#"><i class="fa-solid fa-paper-plane"></i> Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Valentina Ramos · Psicóloga Clínica · COLPSIC Reg. 12345</span>
+      <span>Hecho con <i class="fa-solid fa-brain" style="color:var(--color-sage-light);"></i> &amp; <i class="fa-solid fa-heart" style="color:#7BAE8C;"></i></span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
